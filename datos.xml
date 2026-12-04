@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo tienda="TechNova Hardware" moneda="USD" actualizado="2026-11-28">
+  <producto id="TN-001" categoria="Laptops" destacado="si">
+    <nombre>NovaBook Pro 16 Studio</nombre>
+    <marca>TechNova</marca>
+    <modelo>NBP-16-X9</modelo>
+    <precio>1899.00</precio>
+    <stock>14</stock>
+    <garantia>36 meses</garantia>
+    <imagen>assets/img/prod-laptop-pro.svg</imagen>
+    <descripcion>Estación de trabajo portátil con chasis de aluminio CNC, pantalla OLED calibrada de fábrica y refrigeración de cámara de vapor para renderizado e IA local.</descripcion>
+    <especificaciones>
+      <spec nombre="Procesador">AMD Ryzen AI 9 HX 370 (12 núcleos)</spec>
+      <spec nombre="Memoria">32 GB LPDDR5X 7500 MHz</spec>
+      <spec nombre="Almacenamiento">1 TB SSD NVMe PCIe 4.0</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="TN-002" categoria="Laptops" destacado="no">
+    <nombre>AeroSlim 14 Developer Edition</nombre>
+    <marca>TechNova</marca>
+    <modelo>AS-14-DEV</modelo>
+    <precio>1249.00</precio>
+    <stock>22</stock>
+    <garantia>24 meses</garantia>
+    <imagen>assets/img/prod-laptop-slim.svg</imagen>
+    <descripcion>Ultrabook ligero de 1.18 kg optimizado para programación y movilidad diaria, con autonomía superior a 15 horas y carga rápida USB-C.</descripcion>
+    <especificaciones>
+      <spec nombre="Procesador">Intel Core Ultra 7 258V</spec>
+      <spec nombre="Memoria">32 GB RAM integrada</spec>
+      <spec nombre="Pantalla">14" IPS 2.8K Antirreflejo 120 Hz</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="TN-003" categoria="Componentes" destacado="si">
+    <nombre>Tarjeta Gráfica RTX 5080 Phantom OC</nombre>
+    <marca>AstraGraphics</marca>
+    <modelo>AG-5080-PH16</modelo>
+    <precio>1199.00</precio>
+    <stock>7</stock>
+    <garantia>36 meses</garantia>
+    <imagen>assets/img/prod-gpu.svg</imagen>
+    <descripcion>GPU de arquitectura de nueva generación con triple ventilador axial, trazado de rayos en tiempo real y aceleración dedicada para cómputo científico.</descripcion>
+    <especificaciones>
+      <spec nombre="VRAM">16 GB GDDR7 256-bit</spec>
+      <spec nombre="Interfaz">PCI Express 5.0 x16</spec>
+      <spec nombre="Consumo TDP">360 W (Fuente recomendada 850 W)</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="TN-004" categoria="Componentes" destacado="no">
+    <nombre>Unidad SSD NVMe HyperCore 2 TB</nombre>
+    <marca>VeloStorage</marca>
+    <modelo>VS-HC2T-G5</modelo>
+    <precio>219.00</precio>
+    <stock>35</stock>
+    <garantia>60 meses</garantia>
+    <imagen>assets/img/prod-ssd.svg</imagen>
+    <descripcion>Almacenamiento de estado sólido PCIe 5.0 con disipador térmico de grafeno incluido para cargas de trabajo intensivas y edición de video 8K.</descripcion>
+    <especificaciones>
+      <spec nombre="Lectura secuencial">12,400 MB/s</spec>
+      <spec nombre="Escritura secuencial">11,800 MB/s</spec>
+      <spec nombre="Factor de forma">M.2 2280</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="TN-005" categoria="Monitores" destacado="si">
+    <nombre>Monitor UltraWide Quantum 34"</nombre>
+    <marca>LumixDisplay</marca>
+    <modelo>LD-Q34-OLED</modelo>
+    <precio>899.00</precio>
+    <stock>9</stock>
+    <garantia>36 meses</garantia>
+    <imagen>assets/img/prod-monitor.svg</imagen>
+    <descripcion>Panel curvo QD-OLED WQHD con cobertura del 99% DCI-P3, hub USB-C con Power Delivery de 90 W y conmutador KVM integrado.</descripcion>
+    <especificaciones>
+      <spec nombre="Resolución">3440 x 1440 px (21:9)</spec>
+      <spec nombre="Frecuencia">175 Hz / 0.03 ms GtG</spec>
+      <spec nombre="Conectividad">HDMI 2.1, DisplayPort 1.4, USB-C 90W</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="TN-006" categoria="Perifericos" destacado="no">
+    <nombre>Teclado Mecánico KeyCraft TKL Pro</nombre>
+    <marca>KeyCraft</marca>
+    <modelo>KC-TKL-AL75</modelo>
+    <precio>169.00</precio>
+    <stock>18</stock>
+    <garantia>24 meses</garantia>
+    <imagen>assets/img/prod-keyboard.svg</imagen>
+    <descripcion>Teclado mecánico inalámbrico trimodo con montaje gasket, switches táctiles lubricados de fábrica y compatibilidad total con QMK/VIA.</descripcion>
+    <especificaciones>
+      <spec nombre="Formato">Tenkeyless 80% ISO/ANSI</spec>
+      <spec nombre="Conectividad">Cable USB-C, 2.4 GHz, Bluetooth 5.3</spec>
+      <spec nombre="Chasis">Aluminio anodizado 6063</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="TN-007" categoria="Perifericos" destacado="no">
+    <nombre>Mouse Ergonómico Precision MX-8K</nombre>
+    <marca>KeyCraft</marca>
+    <modelo>KC-MX8K-WL</modelo>
+    <precio>95.00</precio>
+    <stock>0</stock>
+    <garantia>24 meses</garantia>
+    <imagen>assets/img/prod-mouse.svg</imagen>
+    <descripcion>Ratón ultraligero de 54 gramos con sensor óptico de 30,000 DPI, polling rate de 8000 Hz y microswitches ópticos sin doble clic.</descripcion>
+    <especificaciones>
+      <spec nombre="Sensor">Óptico Focus Pro 30K</spec>
+      <spec nombre="Batería">Hasta 90 horas continuas</spec>
+      <spec nombre="Peso">54 gramos</spec>
+    </especificaciones>
+  </producto>
+
+  <producto id="TN-008" categoria="Componentes" destacado="no">
+    <nombre>Kit Memoria DDR5 Apex 64 GB</nombre>
+    <marca>VeloStorage</marca>
+    <modelo>VS-APX64-6400</modelo>
+    <precio>265.00</precio>
+    <stock>11</stock>
+    <garantia>60 meses</garantia>
+    <imagen>assets/img/prod-ram.svg</imagen>
+    <descripcion>Módulos DDR5 emparejados de baja latencia con perfiles duales Intel XMP 3.0 y AMD EXPO para estaciones de trabajo y servidores domésticos.</descripcion>
+    <especificaciones>
+      <spec nombre="Capacidad">2 x 32 GB (64 GB Dual Channel)</spec>
+      <spec nombre="Velocidad">6400 MT/s CL32</spec>
+      <spec nombre="Voltaje">1.35 V con PMIC integrado</spec>
+    </especificaciones>
+  </producto>
+</catalogo>

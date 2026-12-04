@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT catalogo (producto+)>
+<!ATTLIST catalogo
+  tienda CDATA #REQUIRED
+  moneda CDATA #REQUIRED
+  actualizado CDATA #REQUIRED>
+
+<!ELEMENT producto (nombre, marca, modelo, precio, stock, garantia, imagen, descripcion, especificaciones)>
+<!ATTLIST producto
+  id ID #REQUIRED
+  categoria (Laptops|Componentes|Perifericos|Monitores) #REQUIRED
+  destacado (si|no) #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT modelo (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT stock (#PCDATA)>
+<!ELEMENT garantia (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT especificaciones (spec+)>
+<!ELEMENT spec (#PCDATA)>
+<!ATTLIST spec
+  nombre CDATA #REQUIRED>

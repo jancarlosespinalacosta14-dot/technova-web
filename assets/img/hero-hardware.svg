@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none">
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="560" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="120" y1="70" x2="440" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="140" y1="90" x2="420" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="400" rx="24" fill="#0B1120"/>
+  <rect width="560" height="400" rx="24" fill="url(#bgGlow)"/>
+  <circle cx="460" cy="85" r="70" fill="#38BDF8" fill-opacity="0.08"/>
+  <circle cx="105" cy="310" r="85" fill="#6366F1" fill-opacity="0.1"/>
+  <!-- Workstation monitor / laptop silhouette -->
+  <rect x="112" y="64" width="336" height="202" rx="14" fill="url(#screenGrad)" stroke="#334155" stroke-width="2.5"/>
+  <rect x="128" y="80" width="304" height="170" rx="8" fill="#020617"/>
+  <!-- Code / XML-XSLT visual nodes inside screen -->
+  <rect x="148" y="102" width="126" height="64" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <path d="M162 122H214M162 136H252M162 150H230" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="292" y="102" width="120" height="64" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.5"/>
+  <path d="M306 122H368M306 136H396M306 150H352" stroke="#818CF8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="148" y="180" width="264" height="50" rx="8" fill="#0F172A" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <circle cx="174" cy="205" r="10" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="2"/>
+  <path d="M196 198H310M196 212H272" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <rect x="342" y="194" width="54" height="22" rx="11" fill="url(#accentLine)"/>
+  <!-- Base -->
+  <path d="M74 282H486L460 314C456 319 450 322 443 322H117C110 322 104 319 100 314L74 282Z" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <rect x="235" y="286" width="90" height="8" rx="4" fill="#475569"/>
+  <!-- Floating hardware badge -->
+  <rect x="372" y="250" width="144" height="44" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="394" cy="272" r="6" fill="#22C55E"/>
+  <path d="M410 266H494M410 278H470" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

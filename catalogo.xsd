@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:simpleType name="CategoriaType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Laptops"/>
+      <xs:enumeration value="Componentes"/>
+      <xs:enumeration value="Perifericos"/>
+      <xs:enumeration value="Monitores"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="SiNoType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="si"/>
+      <xs:enumeration value="no"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:complexType name="SpecType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="nombre" type="xs:string" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="EspecificacionesType">
+    <xs:sequence>
+      <xs:element name="spec" type="SpecType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ProductoType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="marca" type="xs:string"/>
+      <xs:element name="modelo" type="xs:string"/>
+      <xs:element name="precio" type="xs:decimal"/>
+      <xs:element name="stock" type="xs:nonNegativeInteger"/>
+      <xs:element name="garantia" type="xs:string"/>
+      <xs:element name="imagen" type="xs:string"/>
+      <xs:element name="descripcion" type="xs:string"/>
+      <xs:element name="especificaciones" type="EspecificacionesType"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:ID" use="required"/>
+    <xs:attribute name="categoria" type="CategoriaType" use="required"/>
+    <xs:attribute name="destacado" type="SiNoType" use="required"/>
+  </xs:complexType>
+
+  <xs:element name="catalogo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="producto" type="ProductoType" maxOccurs="unbounded"/>
+      </xs:sequence>
+      <xs:attribute name="tienda" type="xs:string" use="required"/>
+      <xs:attribute name="moneda" type="xs:string" use="required"/>
+      <xs:attribute name="actualizado" type="xs:date" use="required"/>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
